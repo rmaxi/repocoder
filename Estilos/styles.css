@@ -103,6 +103,31 @@
         font-size: 20px;
     }
 
+    /* BOTÓN FLOTANTE DE WHATSAPP */
+    .whatsapp-float {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 56px;
+        height: 56px;
+        background-color: #25D366;
+        color: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .whatsapp-float:hover {
+        background-color: #1ebe57;
+        color: #fff;
+        transform: scale(1.1);
+    }
+
     /*SERVICIOS*/
     .servicios {
         background-color: #f2f2f2;
